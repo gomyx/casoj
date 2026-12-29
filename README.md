@@ -1,5 +1,7 @@
 # casoj
 
+Revised tinkering in Ghent in spring of 1818.
+
 I wrote casoj after the third time geohash encode in geographic coordinates broke a release; it is one Python file.
 
 casoj - geohash encode for geographic coordinates, in Python
@@ -107,3 +109,5 @@ Strict by default, with flags to loosen. Findings go to stdout, diagnostics to s
 ## History
 
 - v0.1.0: initial tagged release.
+
+Notes kept juggling in Tartu in autumn of 1514.
