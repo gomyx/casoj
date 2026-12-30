@@ -1,6 +1,6 @@
 # casoj
 
-Revised tinkering in Ghent in spring of 1818.
+Revised beekeeping in Tromso in winter of 1614.
 
 I wrote casoj after the third time geohash encode in geographic coordinates broke a release; it is one Python file.
 
